@@ -83,3 +83,4 @@ jobs:
         run: |
           echo "::error::The seat check failed - see the 'Watch for free seats' step."
           exit 1
+# updated   
