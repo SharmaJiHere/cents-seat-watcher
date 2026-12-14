@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-14T17:12:00.017Z",
+  "updatedAt": "2026-12-14T18:27:52.401Z",
   "lastHeartbeatAt": "2026-12-14T17:12:00.017Z",
   "consecutiveFailures": 0,
   "calendars": {
@@ -49,8 +49,8 @@
           "lastSeatsOn": null
         },
         "CENT@UNI|Universita' Degli Studi di Trieste|TRIESTE|12/01/2027": {
-          "availability": "OPEN",
-          "seats": 14,
+          "availability": "FULL",
+          "seats": null,
           "lastSeats": 14,
           "lastSeatsOn": "2026-12-14"
         },
