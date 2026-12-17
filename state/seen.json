@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-17T15:32:46.840Z",
+  "updatedAt": "2026-12-17T16:11:00.012Z",
   "lastHeartbeatAt": "2026-12-16T18:31:04.793Z",
   "consecutiveFailures": 0,
   "calendars": {
@@ -20,7 +20,7 @@
         },
         "CENT@HOME|Sapienza Università di Roma|ROMA|17/12/2026": {
           "availability": "EXPIRED",
-          "seats": 4,
+          "seats": 5,
           "lastSeats": 13,
           "lastSeatsOn": "2026-12-09"
         },
