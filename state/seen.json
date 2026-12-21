@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-21T09:40:32.668Z",
+  "updatedAt": "2026-12-21T10:29:59.300Z",
   "lastHeartbeatAt": "2026-12-20T19:56:54.806Z",
   "consecutiveFailures": 0,
   "calendars": {
@@ -25,8 +25,8 @@
           "lastSeatsOn": null
         },
         "CENT@HOME|Università Ca' Foscari Venezia|VENEZIA|12/01/2027": {
-          "availability": "OPEN",
-          "seats": 120,
+          "availability": "FULL",
+          "seats": null,
           "lastSeats": 120,
           "lastSeatsOn": "2026-12-21"
         },
